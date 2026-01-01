@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Başla</title>
+</head>
+<body>
+    <div id="ist">
+        <p id="gc">Gücün: 1</p>
+        <p id="blg">Bölgelerin: Bütaniye</p>
+        <p id="fth">Fetih Edilmesi Gereken Bölgeler: Hestanya,Böğürt,Ağaçlık,Elmalı,Minak,Simnak,Tozut,Ormanil</p>
+    </div>
+<select name="" id="fsb">
+    <option value="b1">Hestanya (20 Güç)</option>
+    <option value="b2">Böğürt (70 Güç)</option>
+    <option value="b3">Ağaçlık (120 Güç)</option>
+    <option value="b4">Elmalı (40 Güç)</option>
+    <option value="b5">Minak (4 Güç)</option>
+    <option value="b6">Tozut (20 Güç)</option>
+    <option value="b7">Ormanil (140 Güç)</option>
+</select>
+<button onclick="F()">fetih et</button>
+<script>
+    var gc = 1;
+    var gcç = 1;
+    var b1 = "n";
+    var b2 = "n";
+    var b3 = "n";
+    var b4 = "n";
+    var b5 = "n";
+    var b6 = "n";
+    var b7 = "n";
+    setInterval(function(){
+gc += gcç;
+document.getElementById("gc").innerHTML = "Gücün: " + gc;
+    }, 1000);
+    function F(){
+        if (gc >= 20 & b1 == "n"){
+            b1 = "y";
+            document.getElementById("blg").innerHTML += " Hestanya";
+            gcç += 2;
+        }
+        else if (gc >= 70 & b2 == "n"){
+            b2 = "y";
+            document.getElementById("blg").innerHTML += " Böğürt";
+                        gcç += 7;
+        }
+        else if (gc >= 120 & b3 == "n"){
+            b3 = "y";
+            document.getElementById("blg").innerHTML += " Ağaçlık";
+                        gcç += 12;
+        }
+        else if (gc >= 40 & b4 == "n"){
+            b4 = "y";
+            document.getElementById("blg").innerHTML += " Elmalı";
+                        gcç += 4;
+        }
+        else if (gc >= 4 & b5 == "n"){
+            b5 = "y";
+            document.getElementById("blg").innerHTML += " Minak";
+                        gcç += 0.5;
+        }
+        else if (gc >= 20 & b6 == "n"){
+            b6 = "y";
+            document.getElementById("blg").innerHTML += " Tozut";
+                        gcç += 2;
+        }
+        else if (gc >= 140 & b7 == "n"){
+            b7 = "y";
+            document.getElementById("blg").innerHTML += " Ormanil";
+                        gcç += 14;
+        }
+    }
+    setInterval(function(){
+        if(b1 == "y" && b2 == "y"&& b3 == "y"&& b4 == "y"&& b5 == "y"&& b6 == "y"&& b7 == "y"){
+alert("İntikamını Aldın Ve Ağaçsızlar Topluluğunu Tarihe Gömdün !");
+        }
+    }, 1);
+</script>
+</body>
+</html>
